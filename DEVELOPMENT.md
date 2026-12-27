@@ -92,27 +92,7 @@ Successfully deployed the initial Rip & Route homepage to a publicly accessible 
 - Gothic artwork, custom typography, and decorative textures have not been implemented.
 - Full mobile compatibility requires additional testing.
 
-### Troubleshooting
 
-**Issue:** The live website displayed an outdated
-version after deployment.
-
-**Investigation:**
-- Verified local changes were committed and pushed
-  to GitHub.
-- Confirmed successful build and deployment through
-  GitHub Actions.
-- Identified stale browser content as the likely cause.
-
-**Resolution:** Performed a hard refresh using
-Ctrl + Shift + R.
-
-**Lesson Learned:** A successful deployment does not
-guarantee that the browser immediately displays the
-latest content. Verify each stage of the deployment
-pipeline before modifying application code.
-
-**Phase 2: Complete**
 
 ### Next Phase
 Phase 3 — Gothic Visual Identity
