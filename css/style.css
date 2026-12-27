@@ -646,3 +646,38 @@ header h1 {
         max-height: 200px;
     }
 }
+
+/* ========================================
+   DIRECTORY ICONS
+   ======================================== */
+
+.directory li a {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.directory-icon {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    flex-shrink: 0;
+    transition: transform 0.2s ease;
+}
+
+.directory li a:hover .directory-icon {
+    transform: scale(1.08);
+}
+
+/* Responsive directory icons */
+
+@media (max-width: 700px) {
+    .directory-icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .directory li a {
+        gap: 10px;
+    }
+}
