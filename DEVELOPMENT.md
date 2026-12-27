@@ -96,3 +96,61 @@ Successfully deployed the initial Rip & Route homepage to a publicly accessible 
 
 ### Next Phase
 Phase 3 — Gothic Visual Identity
+
+## Phase 3 — Gothic Visual Identity
+
+**Date:** December 27, 2026
+
+### Accomplishments
+
+- Established a dedicated asset directory for backgrounds, borders, fonts, icons, and illustrations.
+- Downloaded and implemented locally hosted fonts.
+- Preserved the accompanying SIL Open Font License (OFL) documentation.
+- Implemented UnifrakturMaguntia for masthead typography.
+- Implemented EB Garamond for general website typography.
+- Applied background texture using CSS.
+- Verified visual changes through local browser testing.
+
+### Technical Concepts Applied
+
+- Asset directory organization
+- Relative file paths
+- Font licensing and redistribution
+- CSS `@font-face` declarations
+- CSS font-family assignments
+- Background styling
+- Local testing and regression troubleshooting
+
+### Challenges and Resolutions
+
+**Challenge 1: Directory organization**
+
+VS Code's Compact Folders setting made it difficult to distinguish individual directories.
+
+**Resolution:** Disabled Compact Folders and verified the correct directory hierarchy.
+
+**Challenge 2: Typography regression**
+
+The Gothic masthead font stopped rendering after modifications to the stylesheet.
+
+**Resolution:** Inspected the CSS and confirmed that the font was registered using `@font-face` but was no longer explicitly assigned to the header. Restored the `font-family` declaration and verified the correction locally.
+
+### Lessons Learned
+
+- Registering a custom font does not automatically apply it to HTML elements.
+- Relative paths allow project assets to remain portable across local and hosted environments.
+- Font licensing must be considered when distributing font files.
+- Incremental testing helps identify and isolate unintended styling changes.
+
+### Remaining Tasks
+
+- Implement decorative borders.
+- Incorporate Gothic illustrations and iconography.
+- Refine the overall visual identity.
+- Verify changes in the  in the production environment.
+
+Outcome
+
+The foundational visual identity of Rip & Route has been established, including custom typography, background texture, and organized visual assets.
+
+Phase 3: In Progress
