@@ -204,3 +204,34 @@ The foundational visual identity of Rip & Route has been established, including 
 ### Outcome
 
 **Phase 3.5: Complete**
+
+### Phase 3.6 — Masthead Illustrations
+**Status:** Complete
+**Date:** December 27, 2026
+
+#### Implementation
+- Integrated two transparent Gothic illustrations into the masthead.
+- Positioned skull and burgundy roses artwork on the left.
+- Positioned vintage computer artwork on the right.
+- Implemented absolute positioning and CSS layering.
+- Adjusted illustration sizing and alignment to match the design reference.
+- Implemented responsive behavior using CSS media queries.
+- Preserved existing typography and ornamental borders.
+
+#### Validation
+- Successfully rendered both PNG assets locally.
+- Confirmed proper illustration positioning.
+- Confirmed responsive behavior during browser resizing.
+- Confirmed no interference with masthead typography.
+- Confirmed no unintended horizontal scrolling.
+
+#### Technical Concepts
+- PNG transparency
+- Relative and absolute positioning
+- CSS stacking and z-index
+- Object fitting and positioning
+- Responsive media queries
+- Local asset management
+
+#### Next Phase
+Phase 3.7 — Anatomical Sidebar Artwork

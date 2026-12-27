@@ -562,3 +562,55 @@ header h1 {
     background-repeat: repeat;
     background-size: 512px 512px;
 }
+
+/* ========================================
+   MASTHEAD ILLUSTRATIONS
+   ======================================== */
+
+.masthead {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.masthead-art {
+    position: absolute;
+    bottom: -4px;
+    width: 30%;
+    height: 108%;
+    object-fit: contain;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.masthead-art-left {
+    left: -25px;
+    object-position: left bottom;
+}
+
+.masthead-art-right {
+    right: -5px;
+    object-position: right bottom;
+}
+
+.masthead h1,
+.masthead p {
+    position: relative;
+    z-index: 1;
+}
+
+/* Responsive masthead illustrations */
+
+@media (max-width: 1000px) {
+    .masthead-art {
+        width: 22%;
+        height: 90%;
+        opacity: 0.65;
+    }
+}
+
+@media (max-width: 700px) {
+    .masthead-art {
+        display: none;
+    }
+}
