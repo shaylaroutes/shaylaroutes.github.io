@@ -464,3 +464,71 @@ header h1 {
     }
 }
 
+/* ========================================
+   ORNAMENTAL NAVIGATION
+   ======================================== */
+
+.navigation a {
+    border: none;
+
+    background:
+        url("../assets/borders/navigation-frame.svg")
+        center / 100% 100% no-repeat,
+        linear-gradient(
+            180deg,
+            #292321,
+            #100c0c,
+            #292321
+        );
+
+    color: #e8dcc4;
+    padding: 16px 20px;
+
+    transition: color 0.2s ease;
+}
+
+/* Hover and keyboard focus */
+
+.navigation a:hover,
+.navigation a:focus-visible {
+    background:
+        url("../assets/borders/navigation-frame.svg")
+        center / 100% 100% no-repeat,
+        linear-gradient(
+            180deg,
+            #480e19,
+            #751a2b,
+            #300a12
+        );
+
+    color: #fff2d6;
+}
+
+/* Current page */
+
+.navigation a[aria-current="page"] {
+    background:
+        url("../assets/borders/navigation-frame.svg")
+        center / 100% 100% no-repeat,
+        linear-gradient(
+            180deg,
+            #480e19,
+            #751a2b,
+            #300a12
+        );
+}
+
+/* Navigation frame corner refinement */
+
+.navigation a {
+    clip-path: polygon(
+        4% 0,
+        96% 0,
+        100% 25%,
+        100% 75%,
+        96% 100%,
+        4% 100%,
+        0 75%,
+        0 25%
+    );
+}
