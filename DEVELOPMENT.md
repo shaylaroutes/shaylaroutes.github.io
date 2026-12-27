@@ -58,3 +58,39 @@
 Successfully deployed the initial Rip & Route homepage to a publicly accessible HTTPS endpoint.
 
 **Phase 1: Complete**
+
+## Phase 2 — Homepage Architecture
+**Date:** December 27, 2026
+
+### Accomplishments
+- Established the project directory structure.
+- Developed the homepage using semantic HTML.
+- Created and linked an external CSS stylesheet.
+- Implemented a three-column layout using CSS Grid.
+- Implemented flexible navigation using CSS Flexbox.
+- Established the preliminary burgundy, black, and parchment color palette.
+- Implemented responsive breakpoints using media queries.
+- Verified desktop rendering and responsive layout behavior through local browser testing.
+
+### Technical Concepts Learned
+- HTML structure and CSS styling
+- CSS classes and element IDs
+- Relative file paths
+- CSS Grid and Flexbox
+- CSS cascade and specificity
+- Responsive web design
+- Local development versus production environments
+
+### Challenges and Resolutions
+- Initially refreshed the production website instead of the local HTML file.
+- Identified the distinction between saving, committing, pushing, and deploying changes.
+- Established a local testing workflow before production deployment.
+
+### Known Limitations
+- Article content and some navigation destinations remain placeholders.
+- Site status indicators are static.
+- Gothic artwork, custom typography, and decorative textures have not been implemented.
+- Full mobile compatibility requires additional testing.
+
+### Next Phase
+Phase 3 — Gothic Visual Identity

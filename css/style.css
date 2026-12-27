@@ -1,0 +1,293 @@
+
+/* ========================================
+   RIP & ROUTE
+   Phase 2: Homepage Architecture
+   ======================================== */
+
+/* GLOBAL SETTINGS */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #100a0b;
+    color: #241a17;
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.5;
+}
+
+/* WEBSITE MASTHEAD */
+
+.masthead {
+    text-align: center;
+    background-color: #21090e;
+    color: #e8dcc5;
+    border: 2px solid #a18b70;
+    padding: 30px 15px;
+}
+
+.masthead h1 {
+    font-size: clamp(40px, 6vw, 80px);
+    margin: 0;
+}
+
+.masthead p {
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin: 5px 0;
+}
+
+/* PRIMARY NAVIGATION */
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.navigation a {
+    flex: 1 1 120px;
+    padding: 10px 20px;
+    background-color: #310d15;
+    color: #e8dcc5;
+    border: 2px solid #a18b70;
+    text-decoration: none;
+    text-transform: uppercase;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+.navigation a:hover {
+    background-color: #641322;
+}
+
+/* THREE-COLUMN LAYOUT */
+
+.page-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr)
+                           minmax(0, 2.7fr)
+                           minmax(0, 1.1fr);
+    gap: 12px;
+    align-items: stretch;
+}
+
+/* REUSABLE CONTENT PANELS */
+
+.panel {
+    background-color: #e5d5b8;
+    border: 2px solid #a18b70;
+}
+
+.panel-heading {
+    background-color: #480d19;
+    color: #e8dcc5;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 18px;
+    margin: 0;
+    padding: 10px;
+}
+
+/* LEFT DIRECTORY */
+
+.directory ul {
+    list-style: none;
+    padding: 15px;
+    margin: 0;
+}
+
+.directory li {
+    padding: 14px 5px;
+    border-bottom: 1px solid #b7a58a;
+}
+
+.directory a {
+    color: #590f1c;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* CENTRAL CONTENT */
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.hero {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.hero h2 {
+    font-size: clamp(24px, 3vw, 40px);
+    font-style: italic;
+    line-height: 1.2;
+    margin: 0 0 20px;
+}
+
+.hero p {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    border-top: 1px solid #79534b;
+    padding-top: 15px;
+    margin-bottom: 0;
+}
+
+/* ARTICLE ARCHIVE */
+
+.articles {
+    flex: 1;
+}
+
+.article-entry {
+    padding: 15px 20px;
+    border-bottom: 1px solid #a18b70;
+}
+
+.article-entry:last-child {
+    border-bottom: none;
+}
+
+.article-entry h3 {
+    color: #590f1c;
+    margin: 0;
+    font-size: 22px;
+}
+
+.article-entry p {
+    margin: 5px 0;
+}
+
+.category {
+    color: #590f1c;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* RIGHT SIDEBAR */
+
+.information {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.artwork {
+    min-height: 160px;
+    background-color: #21191a;
+}
+
+.site-status p,
+.webmaster p {
+    padding: 0 15px;
+}
+
+.online {
+    color: #246b28;
+    font-weight: bold;
+}
+
+.webmaster {
+    flex: 1;
+}
+
+.webmaster p {
+    font-style: italic;
+}
+
+/* FOOTER */
+
+.footer {
+    margin-top: 15px;
+    padding: 10px;
+    text-align: center;
+    background-color: #21090e;
+    color: #e8dcc5;
+    border: 2px solid #a18b70;
+    font-style: italic;
+    font-size: 22px;
+}
+
+/* RESPONSIVE LAYOUT */
+
+@media (max-width: 1000px) {
+    .page-layout {
+        grid-template-columns: 1fr 2fr;
+    }
+
+    .information {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 650px) {
+    body {
+        padding: 10px;
+    }
+
+    .page-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .navigation a {
+        flex: 1 1 40%;
+    }
+}
+
+/* ========================================
+   DESKTOP LAYOUT REFINEMENTS
+   ======================================== */
+
+@media (min-width: 1001px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .masthead {
+        padding: 15px;
+    }
+
+    .masthead h1 {
+        line-height: 1.1;
+    }
+
+    .navigation {
+        margin: 8px 0 12px;
+    }
+
+    .navigation a {
+        padding: 8px 15px;
+    }
+
+    .hero {
+        padding: 22px 15px;
+    }
+
+    .directory li {
+        padding: 12px 5px;
+    }
+
+    .article-entry {
+        padding: 10px 18px;
+    }
+
+    .footer {
+        margin-top: 12px;
+        padding: 5px;
+    }
+
+    .footer p {
+        margin: 5px;
+    }
+}
