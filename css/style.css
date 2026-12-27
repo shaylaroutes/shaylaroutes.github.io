@@ -532,3 +532,33 @@ header h1 {
         0 25%
     );
 }
+
+/* ========================================
+   ANTIQUE SURFACE TEXTURES
+   ======================================== */
+
+/* Parchment content panels */
+
+.directory,
+.hero,
+.articles,
+.site-status,
+.webmaster {
+    background-color: #e3d3b2;
+    background-image:
+        url("../assets/backgrounds/parchment.svg");
+    background-repeat: repeat;
+    background-size: 512px 512px;
+}
+
+/* Burgundy architectural surfaces */
+
+.masthead,
+.panel-heading,
+.footer {
+    background-color: #460d19;
+    background-image:
+        url("../assets/backgrounds/burgundy.svg");
+    background-repeat: repeat;
+    background-size: 512px 512px;
+}

@@ -175,3 +175,32 @@ The foundational visual identity of Rip & Route has been established, including 
 - Verified responsive behavior and visual consistency.
 
 **Status:** Complete
+
+## Phase 3.5 — Antique Surface Textures
+
+**Date:** December 27, 2026
+
+### Accomplishments
+- Created reusable parchment and burgundy SVG texture assets.
+- Implemented procedural textures using the SVG `feTurbulence` filter.
+- Applied parchment textures to content panels.
+- Applied burgundy textures to the masthead, panel headings, and footer.
+- Preserved existing typography, ornamental borders, and navigation styling.
+- Maintained responsive layout behavior.
+
+### Technical Concepts
+- Scalable Vector Graphics (SVG)
+- Procedural texture generation
+- SVG filters
+- CSS background images and repetition
+- Relative asset paths
+- Separation of presentation and document structure
+
+### Design Decisions
+- Prioritized readability over excessive visual distressing.
+- Utilized locally hosted, reusable texture assets.
+- Preserved the existing HTML structure by implementing visual changes exclusively through CSS.
+
+### Outcome
+
+**Phase 3.5: Complete**
