@@ -1,53 +1,59 @@
 # Rip & Route
-### The Digital Knowledge Archive
 
-*For the technically curious.*
+**For the technically curious.**
+
+Rip & Route is an independent technology website dedicated to bridging the gap between technical professionals and everyday technology users.
+
+Its mission is simple: **Understand your technology. Don't just use it.**
 
 ## Project Overview
 
-Rip & Route is an independent technical knowledge website designed to bridge the gap between technical professionals and everyday technology users.
+Inspired by late-1990s and early-2000s internet culture, Rip & Route combines retro web aesthetics with accessible technical education.
 
-The website combines practical technical education with gothic aesthetics and early internet-inspired web design.
+The website also serves as a practical development project supporting my studies in networking and cloud engineering.
 
-**Mission:** Understand your technology. Don't just use it.
+## Content Areas
 
-## Project Objectives
-
-- Develop practical experience with web development and deployment.
-- Establish proficiency with Git and GitHub version control.
-- Communicate technical concepts in an accessible manner.
-- Build a public-facing technical knowledge archive.
-- Apply networking, security and cloud engineering concepts through practical implementation.
+- Computer hardware and troubleshooting
+- Networking fundamentals
+- Digital security
+- Cloud computing
+- Technical terminology and reference materials
 
 ## Technology Stack
 
-| Technology | Purpose |
-|---|---|
-| HTML5 | Website structure |
-| CSS3 (planned) | Styling and responsive layouts |
-| JavaScript (planned) | Interactive functionality |
-| Git | Version control |
-| GitHub | Remote source code repository |
-| GitHub Pages | Static website hosting |
-| Visual Studio Code | Development environment |
-
-## Live Website
-
-https://shaylaroutes.github.io/
+- HTML5
+- CSS3
+- Git
+- GitHub
+- GitHub Pages
+- Visual Studio Code
 
 ## Development Roadmap
 
-- [x] Phase 1 — Infrastructure and initial deployment
-- [ ] Phase 2 — Homepage structure and layout
-- [ ] Phase 3 — Gothic styling and typography
-- [ ] Phase 4 — Custom artwork and visual assets
-- [ ] Phase 5 — Article pages and navigation
-- [ ] Phase 6 — Custom domain, testing and final launch
+- [x] Establish project structure and branding
+- [x] Develop initial website prototype
+- [x] Establish version control and development branches
+- [x] Complete cyber-inspired desktop redesign
+- [ ] Implement responsive layouts
+- [ ] Complete navigation and article functionality
+- [ ] Conduct accessibility and performance testing
+- [ ] Deploy updated website
+- [ ] Publish technical articles
+- [ ] Explore Linux-based cloud hosting
+
+## Repository Structure
+
+| Branch | Purpose |
+|---|---|
+| `main` | Production branch |
+| `cyber-redesign` | Active website development |
+| `gothic-archive` | Archived original creative direction |
 
 ## Project Status
 
-Active development — December 2026
+Under active development. The redesigned desktop interface is complete, with responsive design, functionality, and content development in progress.
 
 ---
 
-*Memento mori. Keep learning.*
+*Docendo discimus* — By teaching, we learn.
