@@ -1,0 +1,897 @@
+/* ========================================
+   RIP & ROUTE
+   Cyber Redesign
+   Phase 4.2 - Design Foundation
+   ======================================== */
+
+
+/* ========================================
+   DESIGN VARIABLES
+   ======================================== */
+
+:root {
+    /* Color palette */
+    --obsidian: #05080c;
+    --midnight: #0b141e;
+    --gunmetal: #202b36;
+    --chrome: #a8b8c8;
+    --electric-blue: #00bfff;
+    --platinum: #e6edf5;
+    --steel-gray: #8496a8;
+    --terminal-green: #39ff88;
+    --deep-blue: #0066cc;
+
+    /* Typography */
+    --font-heading: Arial, Helvetica, sans-serif;
+    --font-body: "Courier New", monospace;
+    --font-editorial: Georgia, "Times New Roman", serif;
+
+    /* Lighting effects */
+    --blue-glow: 0 0 12px rgba(0, 191, 255, 0.45);
+    --metal-shadow: 0 4px 12px rgba(0, 0, 0, 0.8);
+
+    /* Spacing */
+    --panel-gap: 14px;
+    --panel-padding: 18px;
+}
+
+
+/* ========================================
+   GLOBAL RESET
+   ======================================== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 12px;
+
+    background-color: var(--obsidian);
+    background-image: url("../assets/cyber/backgrounds/digitalgrid.png");
+    background-repeat: repeat;
+    background-size: 600px 600px;
+
+    color: var(--platinum);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   GLOBAL TYPOGRAPHY
+   ======================================== */
+
+h1,
+h2,
+h3,
+h4 {
+    margin-top: 0;
+    font-family: var(--font-heading);
+}
+
+a {
+    color: var(--platinum);
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: var(--electric-blue);
+}
+
+a:focus-visible {
+    outline: 2px solid var(--electric-blue);
+    outline-offset: 4px;
+}
+
+img {
+    max-width: 100%;
+}
+
+::selection {
+    background: var(--deep-blue);
+    color: white;
+}
+
+
+/* ========================================
+   SYSTEM STATUS
+   ======================================== */
+
+.online {
+    color: var(--terminal-green);
+    text-shadow: 0 0 8px rgba(57, 255, 136, 0.5);
+}
+
+/* ========================================
+   CYBER MASTHEAD
+   ======================================== */
+
+.masthead {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 220px;
+    padding: 20px;
+
+    background:
+        radial-gradient(ellipse at center,
+            rgba(0, 102, 204, 0.08),
+            transparent 65%),
+        linear-gradient(rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.80)),
+        url("../assets/cyber/backgrounds/digitalgrid.png") center / cover;
+
+    border: 2px solid var(--chrome);
+
+    box-shadow:
+        inset 0 0 30px #000,
+        inset 0 0 6px var(--chrome),
+        var(--metal-shadow);
+}
+
+
+/* CENTRAL BRANDING */
+
+.masthead-brand {
+    position: relative;
+    z-index: 2;
+    width: 58%;
+    text-align: center;
+}
+
+.masthead-brand h1 {
+    margin: 0;
+}
+
+.wordmark {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 230px;
+    object-fit: contain;
+    margin: 0 auto;
+
+    filter: drop-shadow(0 0 16px rgba(0, 153, 255, 0.45));
+}
+
+.tagline {
+    margin: 0;
+
+    font-family: var(--font-heading);
+    font-size: clamp(10px, 1vw, 16px);
+    font-weight: 500;
+    font-style: normal;
+    letter-spacing: 0.45em;
+    text-transform: uppercase;
+
+    color: var(--platinum);
+    text-shadow: var(--blue-glow);
+}
+
+
+/* ========================================
+   MASTHEAD ILLUSTRATIONS
+   ======================================== */
+
+.masthead-art {
+    position: absolute;
+    bottom: 0;
+
+    width: 24%;
+    height: 90%;
+
+    object-fit: contain;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.masthead-art-left {
+    left: 0;
+    right: auto;
+    width: 25%;
+    object-position: left bottom;
+}
+
+.masthead-art-right {
+    right: 0;
+    left: auto;
+    width: 23%;
+    object-position: right bottom;
+}
+
+
+/* RESPONSIVE MASTHEAD */
+
+@media (max-width: 1000px) {
+
+    .masthead {
+        min-height: 180px;
+    }
+
+    .masthead-art {
+        width: 21%;
+    }
+
+    .masthead-brand {
+        width: 62%;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .masthead {
+        min-height: 140px;
+        padding: 16px;
+    }
+
+    .masthead-art {
+        display: none;
+    }
+
+    .masthead-brand {
+        width: 95%;
+    }
+
+    .tagline {
+        letter-spacing: 0.18em;
+    }
+}
+
+/* ========================================
+   CYBER NAVIGATION
+   ======================================== */
+
+.main-nav {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    margin: 12px 0 16px;
+}
+
+.main-nav a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 68px;
+    padding: 12px;
+
+    background-image: url("../assets/cyber/borders/navigationframe.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: var(--platinum);
+    font-family: var(--font-heading);
+    font-size: clamp(12px, 1.2vw, 20px);
+    font-weight: bold;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    text-decoration: none;
+
+    transition:
+        filter 0.2s ease,
+        color 0.2s ease;
+}
+
+/* ACTIVE NAVIGATION BUTTON */
+
+.main-nav a.active {
+    background-image: url("../assets/cyber/borders/activeframe.png");
+    color: white;
+    text-shadow: var(--blue-glow);
+}
+
+/* HOVER EFFECT */
+
+.main-nav a:hover {
+    background-image: url("../assets/cyber/borders/activeframe.png");
+    color: white;
+    filter: brightness(1.2);
+}
+
+/* RESPONSIVE NAVIGATION */
+
+@media (max-width: 700px) {
+    .main-nav {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .main-nav a {
+        min-height: 54px;
+        letter-spacing: 0.08em;
+    }
+
+    .main-nav a:last-child {
+        grid-column: 1 / -1;
+    }
+}
+
+/* ========================================
+   THREE-COLUMN PAGE LAYOUT
+   ======================================== */
+
+.page-layout {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1fr) minmax(0, 3fr) minmax(0, 1fr);
+
+    gap: var(--panel-gap);
+    align-items: start;
+}
+
+.page-layout>* {
+    min-width: 0;
+}
+
+
+/* RESPONSIVE PAGE LAYOUT */
+
+@media (max-width: 1100px) {
+    .page-layout {
+        grid-template-columns:
+            minmax(0, 1fr) minmax(0, 2fr);
+    }
+
+    .page-layout> :last-child {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 700px) {
+    .page-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* ========================================
+   DIRECTORY IMAGE CONSTRAINTS
+   ======================================== */
+
+.directory-icon {
+    display: block;
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.directory ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.directory li a {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px;
+}
+
+/* ========================================
+   CYBER DIRECTORY PANEL
+   ======================================== */
+
+.directory {
+    padding: 14px;
+
+    background:
+        linear-gradient(
+            rgba(5, 8, 12, 0.88),
+            rgba(5, 8, 12, 0.95)
+        ),
+        url("../assets/cyber/backgrounds/gunmetal.png")
+        center / cover;
+
+    border: 2px solid var(--chrome);
+
+    box-shadow:
+        inset 0 0 8px var(--steel-gray),
+        inset 0 0 24px #000,
+        var(--metal-shadow);
+}
+
+.directory .panel-heading {
+    margin: 0 0 12px;
+    padding: 12px 4px;
+
+    background: linear-gradient(
+        180deg,
+        #344454,
+        #101820 50%,
+        #05080c
+    );
+
+    border-top: 1px solid var(--chrome);
+    border-bottom: 2px solid var(--electric-blue);
+
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-align: center;
+    text-transform: uppercase;
+
+    text-shadow: var(--blue-glow);
+}
+
+.directory li {
+    border-bottom: 1px solid rgba(168, 184, 200, 0.25);
+}
+
+.directory li:last-child {
+    border-bottom: none;
+}
+
+.directory li a {
+    padding: 14px 6px;
+    gap: 12px;
+    font-size: clamp(13px, 1.1vw, 18px);
+    transition: background 0.2s ease;
+}
+
+.directory li a:hover {
+    background: rgba(0, 191, 255, 0.08);
+    text-shadow: var(--blue-glow);
+}
+
+.directory-icon {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+
+    filter: drop-shadow(
+        0 0 4px rgba(0, 191, 255, 0.25)
+    );
+}
+
+/* ========================================
+   CYBER HERO PANEL
+   ======================================== */
+
+.hero-panel {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+
+    min-height: 240px;
+    padding: 30px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5, 8, 12, 0.96),
+            rgba(5, 8, 12, 0.45)
+        ),
+        url("../assets/cyber/backgrounds/digitalgrid.png")
+        center / cover;
+
+    border: 2px solid var(--chrome);
+
+    box-shadow:
+        inset 0 0 8px var(--steel-gray),
+        inset 0 0 24px #000,
+        var(--metal-shadow);
+
+    margin-bottom: var(--panel-gap);
+}
+
+
+/* EDITORIAL STATEMENT */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 68%;
+}
+
+.hero-content h2 {
+    margin: 0;
+
+    font-family: var(--font-editorial);
+    font-size: clamp(24px, 2.5vw, 44px);
+    font-style: italic;
+    font-weight: 400;
+    line-height: 1.2;
+
+    color: var(--platinum);
+    text-shadow: 2px 3px 6px #000;
+}
+
+
+/* CYBERNETIC STATUE */
+
+.hero-art {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+
+    width: 38%;
+    height: 100%;
+
+    object-fit: contain;
+    object-position: right bottom;
+
+    z-index: 1;
+    pointer-events: none;
+
+    filter: drop-shadow(
+        0 0 12px rgba(0, 191, 255, 0.25)
+    );
+}
+
+
+/* ILLUMINATED DIVIDER */
+
+.hero-divider {
+    width: 85%;
+    height: 2px;
+    margin-top: 24px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--electric-blue),
+        transparent
+    );
+
+    box-shadow: var(--blue-glow);
+}
+
+
+/* RESPONSIVE HERO */
+
+@media (max-width: 700px) {
+
+    .hero-panel {
+        min-height: 180px;
+        padding: 20px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-art {
+        opacity: 0.15;
+        width: 50%;
+    }
+}
+
+
+/* ========================================
+   ARTICLE ARCHIVE
+   ======================================== */
+
+.articles {
+    position: relative;
+    min-width: 0;
+    padding: 12px;
+
+    background:
+        linear-gradient(
+            rgba(5, 8, 12, 0.90),
+            rgba(5, 8, 12, 0.95)
+        ),
+        url("../assets/cyber/backgrounds/digitalgrid.png");
+
+    border: 2px solid var(--chrome);
+
+    box-shadow:
+        inset 0 0 12px rgba(168, 184, 200, 0.35),
+        var(--metal-shadow);
+}
+
+
+/* ARCHIVE HEADING */
+
+.articles .archive-heading {
+    margin: 0 0 12px;
+    padding: 14px 8px;
+
+    background:
+        linear-gradient(
+            rgba(5, 8, 12, 0.25),
+            rgba(5, 8, 12, 0.85)
+        ),
+        url("../assets/cyber/backgrounds/gunmetal.png")
+        center / cover;
+
+    border-top: 1px solid var(--chrome);
+    border-bottom: 2px solid var(--electric-blue);
+
+    color: var(--platinum);
+    font-family: var(--font-heading);
+    font-size: clamp(12px, 1.2vw, 20px);
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+
+/* ARTICLE ROWS */
+
+.article-entry {
+    display: grid;
+    grid-template-columns: 140px minmax(0, 1fr) 20px;
+    align-items: center;
+    gap: 18px;
+
+    padding: 14px 8px;
+    border-bottom: 1px solid rgba(168, 184, 200, 0.4);
+
+    transition: background 0.2s ease;
+}
+
+.article-entry:last-child {
+    border-bottom: none;
+}
+
+.article-entry:hover {
+    background: rgba(0, 102, 204, 0.08);
+}
+
+
+/* ARTICLE THUMBNAILS */
+
+.article-thumbnail {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: contain;
+
+    background: var(--obsidian);
+    border: 1px solid var(--chrome);
+
+    box-shadow: 0 0 8px rgba(0, 191, 255, 0.15);
+}
+
+
+/* ARTICLE CONTENT */
+
+.article-content {
+    min-width: 0;
+}
+
+.article-content h3 {
+    margin: 0 0 6px;
+
+    font-family: var(--font-body);
+    font-size: clamp(14px, 1.2vw, 19px);
+    font-weight: 600;
+
+    color: var(--platinum);
+    text-shadow: 0 0 6px rgba(0, 191, 255, 0.25);
+}
+
+.article-content p {
+    margin: 0 0 8px;
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--chrome);
+}
+
+.article-content .category {
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--electric-blue);
+}
+
+.article-arrow {
+    color: var(--chrome);
+    font-size: 16px;
+}
+
+
+/* RESPONSIVE ARTICLE ARCHIVE */
+
+@media (max-width: 1000px) {
+
+    .article-entry {
+        grid-template-columns: 100px minmax(0, 1fr) 16px;
+        gap: 12px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .article-entry {
+        grid-template-columns: 75px minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .article-arrow {
+        display: none;
+    }
+
+    .article-content p {
+        font-size: 12px;
+    }
+}
+
+/* ========================================
+   SYSTEM STATUS
+======================================== */
+
+.site-status {
+    background: #05080c;
+    border: 1px solid var(--chrome);
+    box-shadow:
+        inset 0 0 8px rgba(168, 184, 200, 0.25),
+        0 0 6px rgba(168, 184, 200, 0.15);
+    padding: 14px;
+}
+
+.site-status .panel-heading {
+    margin: 0 0 16px;
+    padding: 12px 6px;
+    background: linear-gradient(
+        to bottom,
+        #354654,
+        #0b141e,
+        #05080c
+    );
+    border-top: 1px solid var(--chrome);
+    border-bottom: 2px solid var(--electric-blue);
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 16px;
+}
+
+.status-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 0;
+    font-family: var(--font-body);
+    font-size: 12px;
+    border-bottom: 1px solid var(--gunmetal);
+}
+
+.status-row:last-child {
+    border-bottom: none;
+}
+
+.site-status .online {
+    color: var(--terminal-green);
+}
+
+.site-status .developing {
+    color: var(--electric-blue);
+}
+
+/* ========================================
+   ARCHIVE DEVELOPMENT
+======================================== */
+
+.archive-development {
+    margin-top: var(--panel-gap);
+    padding: 18px;
+    background: #05080c;
+    border: 1px solid var(--chrome);
+    box-shadow:
+        inset 0 0 8px rgba(168, 184, 200, 0.25),
+        0 0 6px rgba(168, 184, 200, 0.15);
+    text-align: center;
+}
+
+.development-globe {
+    display: block;
+    width: 80%;
+    max-width: 200px;
+    height: auto;
+    margin: 0 auto 14px;
+}
+
+.development-label {
+    color: var(--steel-gray);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 0 0 10px;
+}
+
+.development-progress {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* ========================================
+   WEBMASTER PANEL
+======================================== */
+
+.webmaster {
+    margin-top: var(--panel-gap);
+    padding: 14px;
+    background: #05080c;
+    border: 1px solid var(--chrome);
+    box-shadow:
+        inset 0 0 8px rgba(168, 184, 200, 0.25),
+        0 0 6px rgba(168, 184, 200, 0.15);
+}
+
+.webmaster .panel-heading {
+    margin: 0 0 16px;
+    padding: 12px 6px;
+    background: linear-gradient(
+        to bottom,
+        #354654,
+        #0b141e,
+        #05080c
+    );
+    border-top: 1px solid var(--chrome);
+    border-bottom: 2px solid var(--electric-blue);
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+.webmaster p {
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--chrome);
+}
+
+
+/* ========================================
+   WEBSITE FOOTER
+======================================== */
+
+.footer {
+    margin-top: 20px;
+    padding: 0 0 20px;
+    text-align: center;
+}
+
+.footer-divider {
+    display: block;
+    width: 90%;
+    height: 100px;
+    object-fit: cover;
+    object-position: center;
+    margin: 0 auto 10px;
+}
+
+.footer p {
+    margin: 0;
+    color: var(--chrome);
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.footer em {
+    font-family: var(--font-editorial);
+    font-size: 17px;
+    font-weight: 400;
+    font-style: italic;
+    color: var(--platinum);
+}

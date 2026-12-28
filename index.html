@@ -5,32 +5,40 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rip &amp; Route | The Digital Knowledge Archive</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cyber.css">
 </head>
 
 <body>
 
     <!-- WEBSITE MASTHEAD -->
     <header class="masthead">
-        <span class="ornament top-left" aria-hidden="true"></span>
-        <span class="ornament top-right" aria-hidden="true"></span>
-        <span class="ornament bottom-left" aria-hidden="true"></span>
-        <span class="ornament bottom-right" aria-hidden="true"></span>
 
-        <!-- MASTHEAD ILLUSTRATIONS -->
-        <img class="masthead-art masthead-art-left" src="assets/illustrations/skull-roses.png" alt=""
+        <!-- LEFT CYBER ILLUSTRATION -->
+        <img class="masthead-art masthead-art-left" src="assets/cyber/illustrations/cyberskull.png" alt=""
             aria-hidden="true">
 
-        <img class="masthead-art masthead-art-right" src="assets/illustrations/vintage-computer.png" alt=""
+        <!-- CENTRAL BRANDING -->
+        <div class="masthead-brand">
+
+            <h1>
+                <img class="wordmark" src="assets/cyber/branding/wordmark.png" alt="Rip &amp; Route">
+            </h1>
+
+            <p class="tagline">
+                For the technically curious.
+            </p>
+
+        </div>
+
+        <!-- RIGHT CYBER ILLUSTRATION -->
+        <img class="masthead-art masthead-art-right" src="assets/cyber/illustrations/satellitedish.png" alt=""
             aria-hidden="true">
 
-        <h1>Rip &amp; Route</h1>
-        <p>For the technically curious.</p>
     </header>
 
     <!-- PRIMARY NAVIGATION -->
-    <nav class="navigation" aria-label="Main navigation">
-        <a href="index.html" aria-current="page">Home</a>
+    <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" class="active" aria-current="page">Home</a>
         <a href="#computer-help">PC Help</a>
         <a href="#networking">Networks</a>
         <a href="#security">Security</a>
@@ -52,42 +60,42 @@
             <ul>
                 <li>
                     <a href="#computer-help">
-                        <img src="assets/icons/computer.png" alt="" class="directory-icon">
+                        <img src="assets/cyber/icons/computerhelp.png" alt="" class="directory-icon">
                         Computer Help
                     </a>
                 </li>
 
                 <li>
                     <a href="#networking">
-                        <img src="assets/icons/networking.png" alt="" class="directory-icon">
+                        <img src="assets/cyber/icons/networking.png" alt="" class="directory-icon">
                         Networking
                     </a>
                 </li>
 
                 <li>
                     <a href="#security">
-                        <img src="assets/icons/security.png" alt="" class="directory-icon">
+                        <img src="assets/cyber/icons/security.png" alt="" class="directory-icon">
                         Digital Security
                     </a>
                 </li>
 
                 <li>
                     <a href="#cloud">
-                        <img src="assets/icons/cloud.png" alt="" class="directory-icon">
+                        <img src="assets/cyber/icons/cloud.png" alt="" class="directory-icon">
                         Cloud Computing
                     </a>
                 </li>
 
                 <li>
                     <a href="#glossary">
-                        <img src="assets/icons/glossary.png" alt="" class="directory-icon">
+                        <img src="assets/cyber/icons/glossary.png" alt="" class="directory-icon">
                         Glossary
                     </a>
                 </li>
 
                 <li>
                     <a href="#webmaster">
-                        <img src="assets/icons/webmaster.png" alt="" class="directory-icon">
+                        <img src="assets/cyber/icons/webmaster.png" alt="" class="directory-icon">
                         Webmaster
                     </a>
                 </li>
@@ -98,91 +106,126 @@
         <main class="main-content">
 
             <!-- MISSION STATEMENT -->
-            <section class="hero panel">
-                <span class="ornament top-left" aria-hidden="true"></span>
-                <span class="ornament top-right" aria-hidden="true"></span>
-                <span class="ornament bottom-left" aria-hidden="true"></span>
-                <span class="ornament bottom-right" aria-hidden="true"></span>
+            <section class="hero-panel panel">
 
-                <h2>Understand your technology.
-                    Don't just use it.</h2>
-                <p>The Digital Knowledge Archive</p>
+                <div class="hero-content">
+                    <h2>
+                        Understand your technology.
+                        Don't just use it.
+                    </h2>
+
+                    <div class="hero-divider" aria-hidden="true"></div>
+                </div>
+
+                <img src="assets/cyber/illustrations/microchip.png" class="hero-art" alt="" aria-hidden="true">
+
             </section>
+
 
             <!-- ARTICLE ARCHIVE -->
             <section class="articles panel" id="archive">
-                <span class="ornament top-left" aria-hidden="true"></span>
-                <span class="ornament top-right" aria-hidden="true"></span>
-                <span class="ornament bottom-left" aria-hidden="true"></span>
-                <span class="ornament bottom-right" aria-hidden="true"></span>
 
-                <h2 class="panel-heading">Latest Articles</h2>
+                <h2 class="panel-heading archive-heading">
+                    The Digital Knowledge Archive
+                </h2>
 
                 <article class="article-entry" id="computer-help">
-                    <h3>Bringing a dying computer back to life.</h3>
-                    <p>A practical, step-by-step guide to diagnosing
-                        performance issues, removing the junk, and
-                        getting your system running like new.</p>
-                    <span class="category">PC Help</span>
+                    <img src="assets/cyber/thumbnails/computerrepair.png" alt="" class="article-thumbnail">
+
+                    <div class="article-content">
+                        <h3>Bringing a dying computer back to life.</h3>
+                        <p>A practical, step-by-step guide to diagnosing
+                            performance issues, removing the junk, and
+                            getting your system running like new.</p>
+                        <span class="category">PC Help</span>
+                    </div>
+
+                    <span class="article-arrow" aria-hidden="true">▶</span>
                 </article>
 
                 <article class="article-entry" id="networking">
-                    <h3>Ghosts in the network.</h3>
-                    <p>How to find unknown devices, spot suspicious
-                        activity, and secure your home network.</p>
-                    <span class="category">Networks</span>
+                    <img src="assets/cyber/thumbnails/networkghosts.png" alt="" class="article-thumbnail">
+
+                    <div class="article-content">
+                        <h3>Ghosts in the network.</h3>
+                        <p>How to find unknown devices, spot suspicious
+                            activity, and secure your home network.</p>
+                        <span class="category">Networks</span>
+                    </div>
+
+                    <span class="article-arrow" aria-hidden="true">▶</span>
                 </article>
 
                 <article class="article-entry">
-                    <h3>The anatomy of a computer.</h3>
-                    <p>A breakdown of the key components, how they
-                        work together, and what actually matters
-                        for performance.</p>
-                    <span class="category">PC Help</span>
+                    <img src="assets/cyber/thumbnails/computeranatomy.png" alt="" class="article-thumbnail">
+
+                    <div class="article-content">
+                        <h3>The anatomy of a computer.</h3>
+                        <p>A breakdown of the key components, how they
+                            work together, and what actually matters
+                            for performance.</p>
+                        <span class="category">PC Help</span>
+                    </div>
+
+                    <span class="article-arrow" aria-hidden="true">▶</span>
                 </article>
 
             </section>
+
 
         </main>
 
         <!-- RIGHT SIDEBAR -->
         <aside class="information">
 
-            <!-- ANATOMICAL ARTWORK -->
-            <div class="artwork panel" aria-hidden="true">
-                <span class="ornament top-left" aria-hidden="true"></span>
-                <span class="ornament top-right" aria-hidden="true"></span>
-                <span class="ornament bottom-left" aria-hidden="true"></span>
-                <span class="ornament bottom-right" aria-hidden="true"></span>
 
-                <img class="anatomical-art" src="assets/illustrations/anatomical-skull.png"
-                    alt="Anatomical illustration of a human skull" aria-hidden="true">
-            </div>
 
-            <!-- SITE STATUS -->
+            <!-- SYSTEM STATUS -->
             <section class="site-status panel">
-                <span class="ornament top-left" aria-hidden="true"></span>
-                <span class="ornament top-right" aria-hidden="true"></span>
-                <span class="ornament bottom-left" aria-hidden="true"></span>
-                <span class="ornament bottom-right" aria-hidden="true"></span>
+                <h2 class="panel-heading">System Status</h2>
 
-                <h2 class="panel-heading">Site Status</h2>
-                <p>Website: <span class="online">Online</span></p>
-                <p>Archive: Under development</p>
+                <div class="status-row">
+                    <span>Website:</span>
+                    <span class="online">ONLINE</span>
+                </div>
+
+                <div class="status-row">
+                    <span>Archive:</span>
+                    <span class="developing">DEVELOPING</span>
+                </div>
+
+                <div class="status-row">
+                    <span>Version:</span>
+                    <span>1.0</span>
+                </div>
+            </section>
+
+            <!-- ARCHIVE DEVELOPMENT -->
+            <section class="archive-development panel">
+
+                <img src="assets/cyber/illustrations/globe.png" class="development-globe" alt="">
+
+                <p class="development-label">
+                    Archive Development
+                </p>
+
+                <img src="assets/cyber/decorations/progressbar.png" class="development-progress"
+                    alt="Archive under development">
+
             </section>
 
             <!-- WEBMASTER -->
             <section class="webmaster panel" id="webmaster">
-                <span class="ornament top-left" aria-hidden="true"></span>
-                <span class="ornament top-right" aria-hidden="true"></span>
-                <span class="ornament bottom-left" aria-hidden="true"></span>
-                <span class="ornament bottom-right" aria-hidden="true"></span>
 
                 <h2 class="panel-heading">From the Webmaster</h2>
-                <p>A space for the technically curious.
+
+                <p>
+                    A space for the technically curious.
                     Whether you're troubleshooting a problem,
                     learning something new, or just exploring
-                    how it all works — you're in the right place.</p>
+                    how it all works — you're in the right place.
+                </p>
+
             </section>
 
         </aside>
@@ -191,7 +234,14 @@
 
     <!-- WEBSITE FOOTER -->
     <footer class="footer">
-        <p>Memento mori. Keep learning.</p>
+
+        <img src="assets/cyber/decorations/footerdivider.png" class="footer-divider" alt="">
+
+        <p>
+            <em lang="la">Docendo discimus</em>
+            — By teaching, we learn.
+        </p>
+
     </footer>
 
 </body>
