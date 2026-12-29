@@ -1436,3 +1436,145 @@ img {
         font-size: 16px;
     }
 }
+
+
+/* ========================================
+   WEBMASTER PAGE
+   ======================================== */
+
+.webmaster-profile,
+.webmaster-links {
+    margin-top: var(--panel-gap);
+    padding: var(--panel-padding);
+    background: var(--obsidian);
+    border: 1px solid var(--chrome);
+    box-shadow:
+        inset 0 0 12px rgba(168, 184, 200, 0.08),
+        var(--metal-shadow);
+}
+
+/* Metallic panel headings */
+
+.webmaster-profile .panel-heading,
+.webmaster-links .panel-heading {
+    margin: 0;
+    padding: 12px;
+    background: linear-gradient(
+        180deg,
+        #354654,
+        #0b141e,
+        #05080c
+    );
+    border-top: 1px solid var(--chrome);
+    border-bottom: 2px solid var(--electric-blue);
+    color: var(--platinum);
+    font-size: 18px;
+    letter-spacing: 3px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* Webmaster profile */
+
+.profile-content {
+    padding: 28px 16px 12px;
+}
+
+.profile-name {
+    margin: 0 0 6px;
+    font-size: 32px;
+    color: var(--platinum);
+}
+
+.profile-role {
+    margin: 0 0 24px;
+    color: var(--electric-blue);
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.profile-bio {
+    margin: 0 0 24px;
+    color: var(--chrome);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.profile-focus,
+.profile-interests {
+    color: var(--platinum);
+    font-size: 14px;
+}
+
+.profile-focus {
+    padding-top: 18px;
+    border-top: 1px solid var(--gunmetal);
+}
+
+.profile-interests {
+    margin-top: 12px;
+}
+
+.profile-focus span,
+.profile-interests span {
+    display: inline-block;
+    min-width: 100px;
+    color: var(--steel-gray);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-right: 8px;
+}
+
+/* External links */
+
+.external-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 28px 12px 16px;
+}
+
+.external-links a,
+.contact-placeholder {
+    color: var(--chrome);
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+.external-links a:hover {
+    color: var(--electric-blue);
+    text-shadow: var(--blue-glow);
+}
+
+.contact-placeholder {
+    color: var(--steel-gray);
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 600px) {
+    .profile-content {
+        padding: 20px 6px 10px;
+    }
+
+    .profile-name {
+        font-size: 26px;
+    }
+
+    .profile-role {
+        letter-spacing: 2px;
+    }
+
+    .webmaster-profile .panel-heading,
+    .webmaster-links .panel-heading {
+        font-size: 14px;
+        letter-spacing: 2px;
+    }
+
+    .external-links {
+        gap: 24px;
+    }
+}
