@@ -1255,3 +1255,184 @@ img {
     font-size: 12px;
     letter-spacing: 2px;
 }
+
+
+/* ========================================
+   TECHNICAL GLOSSARY
+======================================== */
+
+/* SEARCH INPUT */
+
+#glossary-query {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    padding: 14px;
+    background: #05080c;
+    border: 1px solid var(--steel-gray);
+    color: var(--platinum);
+    font-family: var(--font-body);
+    font-size: 14px;
+}
+
+#glossary-query::placeholder {
+    color: var(--steel-gray);
+}
+
+#glossary-query:focus {
+    outline: none;
+    border-color: var(--electric-blue);
+    box-shadow: var(--blue-glow);
+}
+
+/* CLEAR BUTTON */
+
+#glossary-clear {
+    padding: 12px 24px;
+    background: linear-gradient(
+        #202b36,
+        #05080c
+    );
+    border: 1px solid var(--steel-gray);
+    color: var(--platinum);
+    font-family: var(--font-body);
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+#glossary-clear:hover,
+#glossary-clear:focus-visible {
+    color: var(--electric-blue);
+    border-color: var(--electric-blue);
+    box-shadow: var(--blue-glow);
+}
+
+/* RECORD COUNTER */
+
+#glossary-results {
+    margin: 16px 0;
+    color: var(--electric-blue);
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+/* ALPHABETICAL NAVIGATION */
+
+.glossary-alphabet {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 18px;
+}
+
+.glossary-alphabet button {
+    flex: 1 0 32px;
+    min-height: 36px;
+    padding: 6px;
+    background: var(--midnight);
+    border: 1px solid var(--gunmetal);
+    color: var(--chrome);
+    font-family: var(--font-body);
+    cursor: pointer;
+}
+
+.glossary-alphabet button:hover,
+.glossary-alphabet button:focus-visible,
+.glossary-alphabet button.active {
+    border-color: var(--electric-blue);
+    color: var(--electric-blue);
+    box-shadow: var(--blue-glow);
+}
+
+.glossary-alphabet button:disabled {
+    opacity: 0.35;
+    cursor: default;
+    box-shadow: none;
+}
+
+/* TERMINOLOGY INDEX */
+
+.glossary-index {
+    min-width: 0;
+    margin-top: var(--panel-gap);
+    padding: var(--panel-padding);
+    background: #080d12;
+    border: 1px solid var(--chrome);
+    box-shadow:
+        inset 0 0 10px rgba(168, 184, 200, 0.15),
+        var(--metal-shadow);
+}
+
+.glossary-index .panel-heading {
+    margin: 0 0 20px;
+    padding: 16px;
+    background: linear-gradient(
+        #354654,
+        #0b141e,
+        #05080c
+    );
+    border-bottom: 2px solid var(--electric-blue);
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 16px;
+}
+
+/* ALPHABETICAL SECTION HEADINGS */
+
+.glossary-letter {
+    margin: 24px 0 0;
+    padding: 10px 14px;
+    background: var(--midnight);
+    border-left: 3px solid var(--electric-blue);
+    color: var(--electric-blue);
+    font-size: 24px;
+}
+
+/* INDIVIDUAL DEFINITIONS */
+
+.glossary-entry {
+    padding: 20px 14px;
+    border-bottom: 1px solid var(--gunmetal);
+}
+
+.glossary-entry h3 {
+    margin: 0 0 8px;
+    color: var(--platinum);
+    font-family: var(--font-body);
+    font-size: 18px;
+}
+
+.glossary-entry p {
+    margin: 10px 0 0;
+    color: var(--chrome);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.glossary-category {
+    color: var(--electric-blue);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* MOBILE GLOSSARY */
+
+@media (max-width: 600px) {
+    .glossary-index {
+        padding: 12px;
+    }
+
+    #glossary-clear {
+        padding: 10px 14px;
+    }
+
+    .glossary-entry {
+        padding: 16px 8px;
+    }
+
+    .glossary-entry h3 {
+        font-size: 16px;
+    }
+}
