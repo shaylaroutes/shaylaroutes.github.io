@@ -304,23 +304,29 @@ img {
     filter: brightness(1.2);
 }
 
+
 /* RESPONSIVE NAVIGATION */
 
 @media (max-width: 700px) {
+
     .main-nav {
-        grid-template-columns: repeat(5, minmax(0, 1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 8px;
     }
 
     .main-nav a {
         min-height: 54px;
+        padding: 10px;
+        font-size: 13px;
         letter-spacing: 0.08em;
+        text-align: center;
     }
 
     .main-nav a:last-child {
         grid-column: 1 / -1;
     }
 }
+
 
 /* ========================================
    THREE-COLUMN PAGE LAYOUT
@@ -353,11 +359,26 @@ img {
     }
 }
 
+
 @media (max-width: 700px) {
+
     .page-layout {
         grid-template-columns: minmax(0, 1fr);
     }
+
+    .page-layout > :nth-child(1) {
+        grid-row: 2;
+    }
+
+    .page-layout > :nth-child(2) {
+        grid-row: 1;
+    }
+
+    .page-layout > :nth-child(3) {
+        grid-row: 3;
+    }
 }
+
 
 /* ========================================
    DIRECTORY IMAGE CONSTRAINTS
@@ -459,6 +480,39 @@ img {
         0 0 4px rgba(0, 191, 255, 0.25)
     );
 }
+
+
+/* RESPONSIVE DIRECTORY */
+
+@media (max-width: 700px) {
+
+    .directory ul {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .directory li,
+    .directory li:last-child {
+        border: 1px solid rgba(168, 184, 200, 0.25);
+    }
+
+    .directory li a {
+        flex-direction: column;
+        justify-content: center;
+        gap: 8px;
+        padding: 12px 6px;
+        min-height: 110px;
+        text-align: center;
+        font-size: 12px;
+    }
+
+    .directory-icon {
+        width: 44px;
+        height: 44px;
+    }
+}
+
 
 /* ========================================
    CYBER HERO PANEL
@@ -713,21 +767,33 @@ img {
     }
 }
 
+
 @media (max-width: 600px) {
 
     .article-entry {
-        grid-template-columns: 75px minmax(0, 1fr);
-        gap: 10px;
+        grid-template-columns: 85px minmax(0, 1fr);
+        align-items: start;
+        gap: 12px;
     }
 
     .article-arrow {
         display: none;
     }
 
+    .article-content h3 {
+        font-size: 15px;
+    }
+
     .article-content p {
-        font-size: 12px;
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .articles .archive-heading {
+        letter-spacing: 0.15em;
     }
 }
+
 
 /* ========================================
    SYSTEM STATUS
@@ -894,4 +960,36 @@ img {
     font-weight: 400;
     font-style: italic;
     color: var(--platinum);
+}
+
+
+/* ========================================
+   RESPONSIVE TABLET SIDEBAR
+   ======================================== */
+
+@media (min-width: 701px) and (max-width: 1100px) {
+
+    .information {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--panel-gap);
+        align-items: stretch;
+    }
+
+    .information .archive-development,
+    .information .webmaster {
+        margin-top: 0;
+    }
+
+    .information .development-globe {
+        max-width: 140px;
+    }
+
+    .information .development-progress {
+        max-width: 280px;
+    }
+
+    .information .webmaster {
+        grid-column: 1 / -1;
+    }
 }
