@@ -1774,3 +1774,20 @@ img {
         border-top: 1px solid var(--gunmetal);
     }
 }
+
+/* CLICKABLE ARTICLE CARDS */
+
+a.article-entry {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+a.article-entry:hover {
+    background: rgba(0, 191, 255, 0.05);
+}
+
+a.article-entry:focus-visible {
+    outline: 2px solid var(--electric-blue);
+    outline-offset: -2px;
+}
