@@ -366,15 +366,15 @@ img {
         grid-template-columns: minmax(0, 1fr);
     }
 
-    .page-layout > :nth-child(1) {
+    .page-layout> :nth-child(1) {
         grid-row: 2;
     }
 
-    .page-layout > :nth-child(2) {
+    .page-layout> :nth-child(2) {
         grid-row: 1;
     }
 
-    .page-layout > :nth-child(3) {
+    .page-layout> :nth-child(3) {
         grid-row: 3;
     }
 }
@@ -413,12 +413,9 @@ img {
     padding: 14px;
 
     background:
-        linear-gradient(
-            rgba(5, 8, 12, 0.88),
-            rgba(5, 8, 12, 0.95)
-        ),
-        url("../assets/cyber/backgrounds/gunmetal.png")
-        center / cover;
+        linear-gradient(rgba(5, 8, 12, 0.88),
+            rgba(5, 8, 12, 0.95)),
+        url("../assets/cyber/backgrounds/gunmetal.png") center / cover;
 
     border: 2px solid var(--chrome);
 
@@ -432,12 +429,10 @@ img {
     margin: 0 0 12px;
     padding: 12px 4px;
 
-    background: linear-gradient(
-        180deg,
-        #344454,
-        #101820 50%,
-        #05080c
-    );
+    background: linear-gradient(180deg,
+            #344454,
+            #101820 50%,
+            #05080c);
 
     border-top: 1px solid var(--chrome);
     border-bottom: 2px solid var(--electric-blue);
@@ -476,9 +471,7 @@ img {
     height: 56px;
     object-fit: contain;
 
-    filter: drop-shadow(
-        0 0 4px rgba(0, 191, 255, 0.25)
-    );
+    filter: drop-shadow(0 0 4px rgba(0, 191, 255, 0.25));
 }
 
 
@@ -530,13 +523,10 @@ img {
     padding: 30px;
 
     background:
-        linear-gradient(
-            90deg,
+        linear-gradient(90deg,
             rgba(5, 8, 12, 0.96),
-            rgba(5, 8, 12, 0.45)
-        ),
-        url("../assets/cyber/backgrounds/digitalgrid.png")
-        center / cover;
+            rgba(5, 8, 12, 0.45)),
+        url("../assets/cyber/backgrounds/digitalgrid.png") center / cover;
 
     border: 2px solid var(--chrome);
 
@@ -587,9 +577,7 @@ img {
     z-index: 1;
     pointer-events: none;
 
-    filter: drop-shadow(
-        0 0 12px rgba(0, 191, 255, 0.25)
-    );
+    filter: drop-shadow(0 0 12px rgba(0, 191, 255, 0.25));
 }
 
 
@@ -600,12 +588,10 @@ img {
     height: 2px;
     margin-top: 24px;
 
-    background: linear-gradient(
-        90deg,
-        transparent,
-        var(--electric-blue),
-        transparent
-    );
+    background: linear-gradient(90deg,
+            transparent,
+            var(--electric-blue),
+            transparent);
 
     box-shadow: var(--blue-glow);
 }
@@ -641,10 +627,8 @@ img {
     padding: 12px;
 
     background:
-        linear-gradient(
-            rgba(5, 8, 12, 0.90),
-            rgba(5, 8, 12, 0.95)
-        ),
+        linear-gradient(rgba(5, 8, 12, 0.90),
+            rgba(5, 8, 12, 0.95)),
         url("../assets/cyber/backgrounds/digitalgrid.png");
 
     border: 2px solid var(--chrome);
@@ -662,12 +646,9 @@ img {
     padding: 14px 8px;
 
     background:
-        linear-gradient(
-            rgba(5, 8, 12, 0.25),
-            rgba(5, 8, 12, 0.85)
-        ),
-        url("../assets/cyber/backgrounds/gunmetal.png")
-        center / cover;
+        linear-gradient(rgba(5, 8, 12, 0.25),
+            rgba(5, 8, 12, 0.85)),
+        url("../assets/cyber/backgrounds/gunmetal.png") center / cover;
 
     border-top: 1px solid var(--chrome);
     border-bottom: 2px solid var(--electric-blue);
@@ -811,12 +792,10 @@ img {
 .site-status .panel-heading {
     margin: 0 0 16px;
     padding: 12px 6px;
-    background: linear-gradient(
-        to bottom,
-        #354654,
-        #0b141e,
-        #05080c
-    );
+    background: linear-gradient(to bottom,
+            #354654,
+            #0b141e,
+            #05080c);
     border-top: 1px solid var(--chrome);
     border-bottom: 2px solid var(--electric-blue);
     text-align: center;
@@ -903,12 +882,10 @@ img {
 .webmaster .panel-heading {
     margin: 0 0 16px;
     padding: 12px 6px;
-    background: linear-gradient(
-        to bottom,
-        #354654,
-        #0b141e,
-        #05080c
-    );
+    background: linear-gradient(to bottom,
+            #354654,
+            #0b141e,
+            #05080c);
     border-top: 1px solid var(--chrome);
     border-bottom: 2px solid var(--electric-blue);
     text-align: center;
@@ -1090,7 +1067,8 @@ img {
 
 /* ACTIVE DIRECTORY ITEM */
 
-.directory a[aria-current="page"] {
+.directory a[aria-current="page"],
+.directory a[aria-current="location"] {
     color: var(--electric-blue);
     background: rgba(0, 191, 255, 0.08);
     box-shadow: inset 3px 0 0 var(--electric-blue);
@@ -1157,12 +1135,10 @@ img {
 .archive-search .panel-heading {
     margin: 0 0 20px;
     padding: 14px;
-    background: linear-gradient(
-        180deg,
-        #354654,
-        #0b141e,
-        #05080c
-    );
+    background: linear-gradient(180deg,
+            #354654,
+            #0b141e,
+            #05080c);
     border-top: 1px solid var(--chrome);
     border-bottom: 2px solid var(--electric-blue);
     color: var(--platinum);
@@ -1210,11 +1186,9 @@ img {
 
 #clear-search {
     padding: 12px 24px;
-    background: linear-gradient(
-        180deg,
-        var(--gunmetal),
-        var(--obsidian)
-    );
+    background: linear-gradient(180deg,
+            var(--gunmetal),
+            var(--obsidian));
     border: 1px solid var(--chrome);
     color: var(--platinum);
     font-family: var(--font-body);
@@ -1289,10 +1263,8 @@ img {
 
 #glossary-clear {
     padding: 12px 24px;
-    background: linear-gradient(
-        #202b36,
-        #05080c
-    );
+    background: linear-gradient(#202b36,
+            #05080c);
     border: 1px solid var(--steel-gray);
     color: var(--platinum);
     font-family: var(--font-body);
@@ -1366,11 +1338,9 @@ img {
 .glossary-index .panel-heading {
     margin: 0 0 20px;
     padding: 16px;
-    background: linear-gradient(
-        #354654,
-        #0b141e,
-        #05080c
-    );
+    background: linear-gradient(#354654,
+            #0b141e,
+            #05080c);
     border-bottom: 2px solid var(--electric-blue);
     text-align: center;
     text-transform: uppercase;
@@ -1459,12 +1429,10 @@ img {
 .webmaster-links .panel-heading {
     margin: 0;
     padding: 12px;
-    background: linear-gradient(
-        180deg,
-        #354654,
-        #0b141e,
-        #05080c
-    );
+    background: linear-gradient(180deg,
+            #354654,
+            #0b141e,
+            #05080c);
     border-top: 1px solid var(--chrome);
     border-bottom: 2px solid var(--electric-blue);
     color: var(--platinum);
