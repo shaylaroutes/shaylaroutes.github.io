@@ -55,7 +55,7 @@ body {
     padding: 12px;
 
     background-color: var(--obsidian);
-    background-image: url("../assets/cyber/backgrounds/digitalgrid-1200.webp");
+    background-image: url("../assets/cyber/backgrounds/digitalgrid-1200-q90.webp");
     background-repeat: repeat;
     background-size: 600px 600px;
 
@@ -133,7 +133,7 @@ img {
             transparent 65%),
         linear-gradient(rgba(0, 0, 0, 0.65),
             rgba(0, 0, 0, 0.80)),
-        url("../assets/cyber/backgrounds/digitalgrid-1200.webp") center / cover;
+        url("../assets/cyber/backgrounds/digitalgrid-1200-q90.webp") center / cover;
 
     border: 2px solid var(--chrome);
 
@@ -526,7 +526,7 @@ img {
         linear-gradient(90deg,
             rgba(5, 8, 12, 0.96),
             rgba(5, 8, 12, 0.45)),
-        url("../assets/cyber/backgrounds/digitalgrid-1200.webp") center / cover;
+        url("../assets/cyber/backgrounds/digitalgrid-1200-q90.webp") center / cover;
 
     border: 2px solid var(--chrome);
 
@@ -629,7 +629,7 @@ img {
     background:
         linear-gradient(rgba(5, 8, 12, 0.90),
             rgba(5, 8, 12, 0.95)),
-        url("../assets/cyber/backgrounds/digitalgrid-1200.webp");
+        url("../assets/cyber/backgrounds/digitalgrid-1200-q90.webp");
 
     border: 2px solid var(--chrome);
 
