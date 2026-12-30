@@ -55,7 +55,7 @@ body {
     padding: 12px;
 
     background-color: var(--obsidian);
-    background-image: url("../assets/cyber/backgrounds/digitalgrid.webp");
+    background-image: url("../assets/cyber/backgrounds/digitalgrid-1200.webp");
     background-repeat: repeat;
     background-size: 600px 600px;
 
@@ -133,7 +133,7 @@ img {
             transparent 65%),
         linear-gradient(rgba(0, 0, 0, 0.65),
             rgba(0, 0, 0, 0.80)),
-        url("../assets/cyber/backgrounds/digitalgrid.webp") center / cover;
+        url("../assets/cyber/backgrounds/digitalgrid-1200.webp") center / cover;
 
     border: 2px solid var(--chrome);
 
@@ -270,7 +270,7 @@ img {
     min-height: 68px;
     padding: 12px;
 
-    background-image: url("../assets/cyber/borders/navigationframe.webp");
+    background-image: url("../assets/cyber/borders/navigationframe-768.webp");
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
@@ -291,7 +291,7 @@ img {
 /* ACTIVE NAVIGATION BUTTON */
 
 .main-nav a.active {
-    background-image: url("../assets/cyber/borders/activeframe.webp");
+    background-image: url("../assets/cyber/borders/activeframe-768.webp");
     color: white;
     text-shadow: var(--blue-glow);
 }
@@ -299,7 +299,7 @@ img {
 /* HOVER EFFECT */
 
 .main-nav a:hover {
-    background-image: url("../assets/cyber/borders/activeframe.webp");
+    background-image: url("../assets/cyber/borders/activeframe-768.webp");
     color: white;
     filter: brightness(1.2);
 }
@@ -415,7 +415,7 @@ img {
     background:
         linear-gradient(rgba(5, 8, 12, 0.88),
             rgba(5, 8, 12, 0.95)),
-        url("../assets/cyber/backgrounds/gunmetal.webp") center / cover;
+        url("../assets/cyber/backgrounds/gunmetal-600.webp") center / cover;
 
     border: 2px solid var(--chrome);
 
@@ -526,7 +526,7 @@ img {
         linear-gradient(90deg,
             rgba(5, 8, 12, 0.96),
             rgba(5, 8, 12, 0.45)),
-        url("../assets/cyber/backgrounds/digitalgrid.webp") center / cover;
+        url("../assets/cyber/backgrounds/digitalgrid-1200.webp") center / cover;
 
     border: 2px solid var(--chrome);
 
@@ -629,7 +629,7 @@ img {
     background:
         linear-gradient(rgba(5, 8, 12, 0.90),
             rgba(5, 8, 12, 0.95)),
-        url("../assets/cyber/backgrounds/digitalgrid.webp");
+        url("../assets/cyber/backgrounds/digitalgrid-1200.webp");
 
     border: 2px solid var(--chrome);
 
@@ -648,7 +648,7 @@ img {
     background:
         linear-gradient(rgba(5, 8, 12, 0.25),
             rgba(5, 8, 12, 0.85)),
-        url("../assets/cyber/backgrounds/gunmetal.webp") center / cover;
+        url("../assets/cyber/backgrounds/gunmetal-600.webp") center / cover;
 
     border-top: 1px solid var(--chrome);
     border-bottom: 2px solid var(--electric-blue);
