@@ -1,0 +1,63 @@
+
+[
+    {
+        "term": "Bandwidth",
+        "category": "Networking",
+        "definition": "The maximum data transfer capacity of a communication link, typically measured in bits per second."
+    },
+    {
+        "term": "Client",
+        "category": "Networking",
+        "definition": "A device or application that requests resources or services from a server."
+    },
+    {
+        "term": "DNS",
+        "category": "Networking",
+        "definition": "Domain Name System. A distributed naming system that resolves domain names to IP addresses and other records."
+    },
+    {
+        "term": "Firewall",
+        "category": "Security",
+        "definition": "A hardware or software security mechanism that controls network traffic according to defined rules."
+    },
+    {
+        "term": "Hypervisor",
+        "category": "Cloud Computing",
+        "definition": "Software or firmware that creates and manages virtual machines by allocating underlying hardware resources."
+    },
+    {
+        "term": "Kernel",
+        "category": "Operating Systems",
+        "definition": "The core component of an operating system that manages hardware resources and provides essential system services."
+    },
+    {
+        "term": "Latency",
+        "category": "Networking",
+        "definition": "The time delay associated with transmitting data or completing a communication operation."
+    },
+    {
+        "term": "Linux Distribution",
+        "category": "Operating Systems",
+        "definition": "An operating system distribution that combines the Linux kernel with supporting software, utilities, libraries, and package management tools."
+    },
+    {
+        "term": "Package Manager",
+        "category": "Operating Systems",
+        "definition": "A software tool that automates the installation, updating, configuration, and removal of software packages."
+    },
+    {
+        "term": "Protocol",
+        "category": "Networking",
+        "definition": "A defined set of rules governing communication between devices or applications."
+    },
+    {
+        "term": "Server",
+        "category": "Networking",
+        "definition": "A computer or software application that provides resources, data, or services to clients."
+    },
+    {
+        "term": "Virtual Machine",
+        "category": "Cloud Computing",
+        "definition": "A software-defined computing environment that uses virtualized hardware to run its own operating system and applications."
+    }
+]
