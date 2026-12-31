@@ -1,3 +1,4 @@
+
 # Rip & Route
 
 **For the technically curious.**
@@ -20,14 +21,34 @@ The website also serves as a practical development project supporting my studies
 - Cloud computing
 - Technical terminology and reference materials
 
+## Core Features
+
+- Responsive desktop, tablet, and mobile layouts
+- Category-based technical knowledge archive
+- Interactive article search
+- JSON-driven technical glossary
+- Alphabetical terminology filtering
+- Reusable article architecture
+- Webmaster profile and contact integration
+- Optimized WebP graphical assets
+- Responsive image delivery
+
 ## Technology Stack
 
-- HTML5
-- CSS3
-- Git
-- GitHub
-- GitHub Pages
-- Visual Studio Code
+| Technology | Purpose |
+|---|---|
+| HTML5 | Semantic document structure |
+| CSS3 | Visual styling and responsive layouts |
+| JavaScript | Interactive search and dynamic content |
+| JSON | Structured glossary data |
+| WebP | Graphical asset optimization |
+| Python | Local HTTP development server |
+| Git | Version control and branch management |
+| GitHub | Remote source code repository |
+| GitHub Pages | Static website hosting |
+| Cloudflare | Domain registration and email routing |
+| Visual Studio Code | Development environment |
+| Chrome DevTools | Debugging and performance analysis |
 
 ## Development Roadmap
 
@@ -35,11 +56,20 @@ The website also serves as a practical development project supporting my studies
 - [x] Develop initial website prototype
 - [x] Establish version control and development branches
 - [x] Complete cyber-inspired desktop redesign
-- [ ] Implement responsive layouts
-- [ ] Complete navigation and article functionality
-- [ ] Conduct accessibility and performance testing
-- [ ] Deploy updated website
-- [ ] Publish technical articles
+- [x] Implement responsive layouts
+- [x] Develop category pages and site-wide navigation
+- [x] Implement interactive archive search
+- [x] Develop dynamic technical glossary
+- [x] Implement webmaster profile and contact integration
+- [x] Establish reusable article architecture
+- [x] Conduct functional and responsive testing
+- [x] Optimize graphical assets and responsive image delivery
+- [x] Update development documentation
+- [ ] Complete final pre-production validation
+- [ ] Integrate development branches into production
+- [ ] Configure custom domain and verify HTTPS
+- [ ] Publish initial technical articles
+- [ ] Establish ongoing maintenance standards
 - [ ] Explore Linux-based cloud hosting
 
 ## Repository Structure
@@ -47,12 +77,23 @@ The website also serves as a practical development project supporting my studies
 | Branch | Purpose |
 |---|---|
 | `main` | Production branch |
-| `cyber-redesign` | Active website development |
+| `cyber-redesign` | Cyber-inspired interface and functionality development |
+| `performance-optimization` | Asset optimization and pre-production development |
 | `gothic-archive` | Archived original creative direction |
+
+## Development Documentation
+
+The project's implementation history, technical concepts, design decisions, troubleshooting procedures, and development milestones are documented in [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Project Status
 
-Under active development. The redesigned desktop interface is complete, with responsive design, functionality, and content development in progress.
+**Current milestone:** Phase 14 — Pre-production preparation.
+
+The website has evolved from an initial static prototype into a responsive, multi-page technical knowledge archive with interactive functionality, structured data, reusable article architecture, and optimized graphical assets.
+
+Final validation, production integration, custom domain configuration, and initial article publication remain in progress.
+
+**Registered domain:** ripandroute.com
 
 ---
 
